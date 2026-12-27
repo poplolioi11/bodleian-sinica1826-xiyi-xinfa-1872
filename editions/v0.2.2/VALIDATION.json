@@ -1,0 +1,21 @@
+{
+  "version": "0.2.2",
+  "units": 472,
+  "edited_codepoints": 1,
+  "uncertainty_entries": 71,
+  "checks": [
+    "Previous archive SHA-256 and declared edits",
+    "Complete primary JSON / TXT / TEI unit order and text",
+    "TEI XML well-formedness and unique identifiers",
+    "CFF parsing, authors, version and release URL",
+    "Unchanged license text",
+    "No undeclared changes to transcription units"
+  ],
+  "scope": "File consistency only. No formal CFF or TEI schema certification, human double collation or measured accuracy.",
+  "format_sha256": {
+    "book.json": "db767dd6e4acc5d8873699442028a561d3f84de1a88571f3eac1eb890cde70d6",
+    "book.tei.xml": "dae7b9dea6467ca02a9f3704ecfba1c2b0ab9a643467c304a20aadcbe3cb6c45",
+    "book.txt": "233bde20498653436eac5183bfeba8f379c61d42f3247cf2b71b4420ba643832",
+    "errata.json": "2b45e51c13f2dcca3e82f0efbd8ff5b0920fbefa24734d4faf3e612e1237a013"
+  }
+}

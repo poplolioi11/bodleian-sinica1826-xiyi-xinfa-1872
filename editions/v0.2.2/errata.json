@@ -1,0 +1,31 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.24156810",
+  "base_archive_sha256": "1bd36887418b61a69f22cbf016ab24f2b4d703cff15fea9324b85668c86ef381",
+  "concept_doi": "10.5281/zenodo.23971329",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted non-blind AI image review of listed positions. No human or expert verification.",
+  "position_convention": "Zero-based Unicode codepoint spans in the complete marked JSON unit. End excluded. Bounding boxes are approximate [left,top,right,bottom] on the cited image at the indicated resolution.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 11,
+      "unit": "p18-u008",
+      "start": 26,
+      "end": 27,
+      "before": "掣",
+      "after": "擘",
+      "decision": "採用",
+      "reason": "「以免」下末字上部左有尸、口，右有辛形，合為辟，下為手，讀「擘」。",
+      "source_image_sha256": "a70bc5bb5e9fca3bacaa9ebff3d33e376ac94cd2934c38ce9b5002aaf1e99e5c",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e9f30f8a-35f1-48d4-8df7-a9d19876abc9/full/3000,/0/default.jpg",
+      "bbox_xyxy": [
+        1799,
+        2008,
+        1907,
+        2085
+      ]
+    }
+  ]
+}
