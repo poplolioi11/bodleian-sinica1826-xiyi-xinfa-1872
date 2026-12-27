@@ -1,0 +1,32 @@
+{
+  "version": "0.2.3",
+  "page_count": 25,
+  "units": 472,
+  "unit_type": "units",
+  "edited_codepoints": 1,
+  "issue_records": 71,
+  "xml_relaxng": "TEI P5 4.12.0 tei_all",
+  "xml_schema_url": "https://www.tei-c.org/Vault/P5/4.12.0/xml/tei/custom/schema/relaxng/tei_all.rng",
+  "xml_schema_sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48",
+  "cff_schema": "1.2.0",
+  "cff_schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "ordered_text_roundtrip": "passed",
+  "checks": [
+    "Declared changes only against previous archive",
+    "Complete primary unit order and text in JSON, TXT and TEI",
+    "TEI identifiers and Relax NG validation",
+    "CFF JSON Schema validation",
+    "Unchanged license and historical correction data",
+    "Book JSON Schema",
+    "Uncertainty spans and both copies of uncertainty records"
+  ],
+  "scope": "File consistency only. No Schematron, human or expert review, or accuracy measurement.",
+  "content_sha256": {
+    "book.json": "5dd7483bff986cffbd082e7dca8b9e39f2cb2bd293123ee561c722e74f202a4d",
+    "book.txt": "4d2dc87b367ea3e633e59f6cd0048fe562c260f1416e4ba5a6613f7edf39feb3",
+    "book.tei.xml": "3def6895812981370a4eb3303eab7cd0d74d73913578cfd9f256c9347b4f8be3",
+    "errata.json": "39251bf66d6ea8a19ffb4b78f3cf5a5d612fbcbb66c3d844836e61559081591a",
+    "CITATION.cff": "d120ead69773af498085a62b19e27dace6bea1c38c6e6c486710b4faa9b9f8de",
+    "uncertainties.json": "000535cfafa7548d14d8f866f6f6cb2aa3c825da1ee58e40c966e46de6c3832c"
+  }
+}

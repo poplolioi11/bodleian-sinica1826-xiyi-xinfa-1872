@@ -1,0 +1,53 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the specific dataset version and verify quotations against its historical source.",
+  "type": "dataset",
+  "title": "西醫新法([1872];Bodleian Sinica 1826) / Xi yi xin fa [New methods of Western medicine]: Transcription dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "version": "0.2.3",
+  "abstract": "Xi yi xin fa [New methods of Western medicine] is a late-Qing Chinese work on surgery and bandaging, credited to John Glasgow Kerr for oral translation and Lin Xiangdong for written rendering. The catalogue for Bodleian Sinica 1826 supplies [Canton] and [1872]. Based on 25 images, the dataset provides TXT, JSON and TEI XML for 44 designated physical faces, with uncertainties and source mappings for research on medical translation, bandaging history and image-text relationships. The provisional AI transcription includes selected source-image corrections; full human double collation and expert review have not been performed.",
+  "keywords": [
+    "西醫新法",
+    "Xi yi xin fa",
+    "嘉約翰",
+    "John Glasgow Kerr",
+    "林湘東",
+    "Lin Xiangdong",
+    "晚清醫學翻譯",
+    "late-Qing medical translation",
+    "包紮史",
+    "history of bandaging",
+    "外科史",
+    "history of surgery",
+    "圖文關係",
+    "image-text relationships",
+    "印刷史",
+    "print history",
+    "Sinica 1826",
+    "外科器械",
+    "Surgical instruments",
+    "傷口照護",
+    "Wound care",
+    "History of Medicine",
+    "醫學史",
+    "Medicine",
+    "醫學",
+    "Medical history of China",
+    "中國醫學史",
+    "Medical translation",
+    "醫學翻譯",
+    "Medical illustrations",
+    "醫學圖像",
+    "外科",
+    "Surgery"
+  ],
+  "url": "https://github.com/poplolioi11/bodleian-sinica1826-xiyi-xinfa-1872/releases/tag/v0.2.3",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,179 @@
+{
+  "status": "unreleased-local-review-candidate",
+  "version": "0.2.1",
+  "title": "西醫新法([1872];Bodleian Sinica 1826) / Xi yi xin fa [New methods of Western medicine]: Transcription dataset",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "name": "Chu, Chen-Yu",
+        "given_name": "Chen-Yu",
+        "family_name": "Chu",
+        "identifiers": [
+          {
+            "identifier": "0009-0003-9738-6914",
+            "scheme": "orcid"
+          }
+        ]
+      }
+    }
+  ],
+  "keywords": [
+    "西醫新法",
+    "Xi yi xin fa",
+    "嘉約翰",
+    "John Glasgow Kerr",
+    "林湘東",
+    "Lin Xiangdong",
+    "晚清醫學翻譯",
+    "late-Qing medical translation",
+    "包紮史",
+    "history of bandaging",
+    "外科史",
+    "history of surgery",
+    "圖文關係",
+    "image-text relationships",
+    "印刷史",
+    "print history",
+    "Sinica 1826"
+  ],
+  "languages": [
+    {
+      "id": "lzh",
+      "title": {
+        "en": "Literary Chinese"
+      }
+    },
+    {
+      "id": "eng",
+      "title": {
+        "en": "English"
+      }
+    }
+  ],
+  "description": "<p>《西醫新法》（Xi yi xin fa）是討論外科與包紮的晚清漢譯醫學文獻，署嘉約翰（John Glasgow Kerr）口譯、林湘東筆述；Bodleian Sinica 1826 的館目供定刊地 [Canton]、年代 [1872]。本資料集依25幅影像提供44個指定物理面的 TXT、JSON、TEI XML、疑讀與來源對應，可供晚清醫學翻譯、包紮史及圖文關係研究。文字為 AI 暫定轉錄並經局部原圖修訂，未經人類全文雙校或專家審定。</p><p>Xi yi xin fa [New methods of Western medicine] is a late-Qing Chinese work on surgery and bandaging, credited to John Glasgow Kerr for oral translation and Lin Xiangdong for written rendering. The catalogue for Bodleian Sinica 1826 supplies [Canton] and [1872]. Based on 25 images, the dataset provides TXT, JSON and TEI XML for 44 designated physical faces, with uncertainties and source mappings for research on medical translation, bandaging history and image-text relationships. The provisional AI transcription includes selected source-image corrections; full human double collation and expert review have not been performed.</p>",
+  "additional_descriptions": [
+    {
+      "type": {
+        "id": "notes"
+      },
+      "description": "Source: https://digital.bodleian.ox.ac.uk/objects/d07550d1-b969-4d5a-a5f3-5bd10634b21c/ IIIF: https://iiif.bodleian.ox.ac.uk/iiif/manifest/d07550d1-b969-4d5a-a5f3-5bd10634b21c.json Formats: TXT, JSON, TEI XML. Scope: 25 fixed images / 44 designated physical faces. Literary Chinese text with English documentation. Historical text and faithful mechanical transcription receive no new exclusive restriction; copyrightable original documentation and arrangement are CC BY 4.0. Source scans/crops are excluded and retain the separate Bodleian terms in RIGHTS.md and LICENSE.md, including CC BY-NC 4.0 where recorded. Bracketed English titles are editorial translations. Prior v0.2.0 DOI: 10.5281/zenodo.23971701; this proposed v0.2.1 DOI is unknown and omitted."
+    },
+    {
+      "type": {
+        "id": "methods"
+      },
+      "description": "# Methods / 處理方法\n\nv0.2.1 applies a targeted, nonblind review of 9 selected reader questions against the same fixed Bodleian images. Proposed readings and their rationale were already known before image review. Full parent frames were viewed together with original-pixel details where needed. 12 individually specified literal operations (12 codepoints) are adopted; retained and unresolved proposals are listed with source references in TARGETED-CORRECTIONS.json. This round is not a fresh whole-book independent collation.\n\n\n\nThe previous v0.2.0 whole-book AI observation, comparison and source-adjudication history remains preserved in HISTORICAL-METHODS-v0.2.0.md and the existing JSON history. Its coverage and failed or incomplete activities are not upgraded by this selected review. Historical count statements describe that version; current counts are 472 units, 9189 literal Unicode codepoints and 71 active uncertainty declarations. Codepoint counts include reference strings where present and are not source character counts or error rates.\n\nNo Unicode normalization, global variant or punctuation replacement, reading-order change, gaiji-ID change, or modernization is applied. Fixed unit strings drive the JSON, TXT and TEI XML exports without new model rewriting. Unknown glyph extent remains unknown; original uncertainties and superseded readings remain in version history. The two current gaiji reference notations, where present, remain unchanged.\n\nFull human double collation, expert review, peer review and accuracy measurement have not been performed. Exact model identifiers, reasoning settings and complete token counters for the native AI review were not reported and remain unknown. Format, schema, hash and round-trip checks establish engineering properties only. The minimal TEI P5 projection is not a complete scholarly apparatus; no custom ODD or Schematron is claimed.\n\nSource scans and crops, dedicated programs, prompts and complete private working records are excluded. The complete image-to-text production method is not publicly reproducible from this package. See RIGHTS.md and LICENSE.md for the distinct historical-text, original-documentation and Bodleian-image terms. This is historical-document transcription; no biological research or modern clinical instructions are provided.\n"
+    }
+  ],
+  "rights": [
+    {
+      "id": "cc-by-4.0",
+      "title": {
+        "en": "Creative Commons Attribution 4.0 International"
+      },
+      "description": {
+        "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+      },
+      "icon": "cc-by-icon",
+      "props": {
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "scheme": "spdx"
+      }
+    }
+  ],
+  "rights_scope": "Machine-readable CC BY 4.0 is for copyrightable original documentation and arrangement; historical text and source-image rights remain separately described in RIGHTS.md/LICENSE.md.",
+  "source": {
+    "object_url": "https://digital.bodleian.ox.ac.uk/objects/d07550d1-b969-4d5a-a5f3-5bd10634b21c/",
+    "manifest_url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/d07550d1-b969-4d5a-a5f3-5bd10634b21c.json",
+    "shelfmark": "Bodleian Libraries, Sinica 1826",
+    "edition": "官方固定書目供定[Canton]、[1872]；未核定原印刊記或出版者。封面手寫年份另屬後加層，不作原刊紀年。",
+    "author_attribution": "美國嘉約翰口譯；莆田林湘東筆述。官方書目作者欄：Kerr, John Glasgow。"
+  },
+  "related_identifiers": [
+    {
+      "identifier": "https://digital.bodleian.ox.ac.uk/objects/d07550d1-b969-4d5a-a5f3-5bd10634b21c/",
+      "scheme": "url",
+      "relation_type": {
+        "id": "isderivedfrom",
+        "title": {
+          "de": "Wird abgeleitet von",
+          "en": "Is derived from"
+        }
+      }
+    },
+    {
+      "identifier": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/d07550d1-b969-4d5a-a5f3-5bd10634b21c.json",
+      "scheme": "url",
+      "relation_type": {
+        "id": "references",
+        "title": {
+          "de": "Referenziert",
+          "en": "References"
+        }
+      }
+    },
+    {
+      "identifier": "https://github.com/bodleian/east-asian-mss/blob/c177d5a6db8585168b744d38a6bff02186d1968f/collections/chinese/Sinica%201826.xml",
+      "scheme": "url",
+      "relation_type": {
+        "id": "references",
+        "title": {
+          "de": "Referenziert",
+          "en": "References"
+        }
+      }
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/bodleian-sinica1826-xiyi-xinfa-1872",
+      "scheme": "url",
+      "relation_type": {
+        "id": "issupplementto",
+        "title": {
+          "de": "Ergänzt",
+          "en": "Is supplement to"
+        }
+      }
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/bodleian-sinica1826-xiyi-xinfa-1872/releases/tag/v0.2.0",
+      "scheme": "url",
+      "relation_type": {
+        "id": "isnewversionof"
+      }
+    },
+    {
+      "identifier": "10.5281/zenodo.23971701",
+      "scheme": "doi",
+      "relation_type": {
+        "id": "isnewversionof"
+      }
+    }
+  ],
+  "prior_version_doi": "10.5281/zenodo.23971701",
+  "repository": "https://github.com/poplolioi11/bodleian-sinica1826-xiyi-xinfa-1872",
+  "counts": {
+    "canvases": 25,
+    "target_physical_faces": 44,
+    "figure_faces": 6,
+    "main_text_faces": 37,
+    "original_frame_body_blank_faces": 1,
+    "excluded_cover_faces": 4,
+    "units": 472,
+    "codepoints": 9189,
+    "uncertainty_records": 71,
+    "unresolved_source_regions": 15,
+    "unit_source_regions": 1,
+    "square_placeholders": 0,
+    "roles": {
+      "body": 365,
+      "byline": 2,
+      "figure-label": 47,
+      "heading": 1,
+      "other-original-paratext": 4,
+      "printed-page-number": 30,
+      "running-title": 22,
+      "title": 1
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "base_version": "0.2.2",
+  "version": "0.2.3",
+  "base_version_doi": "10.5281/zenodo.25691503",
+  "base_archive_sha256": "c316f5a1b4b8b73524ede18bbc437a33a09282896211a1875f6436b30b94a48e",
+  "concept_doi": "10.5281/zenodo.23971329",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 11,
+      "unit": "p18-u010",
+      "start": 16,
+      "end": 17,
+      "before": "理",
+      "after": "埋",
+      "decision": "採用，保留疑標",
+      "reason": "「生肉」與「口也」間左旁豎筆穿一橫，末筆斜提，與同面 p18-u006「合埋」的土旁相近。高解析圖也未見王旁多出的一橫，依土旁錄「埋」。墨色淺，仍保留「理」異讀。",
+      "source_image_sha256": "a70bc5bb5e9fca3bacaa9ebff3d33e376ac94cd2934c38ce9b5002aaf1e99e5c",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/e9f30f8a-35f1-48d4-8df7-a9d19876abc9/full/3000,/0/default.jpg",
+      "image_size": [
+        3000,
+        2688
+      ],
+      "bbox_xyxy": [
+        1592,
+        1460,
+        1678,
+        1585
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        1583,
+        565,
+        1692,
+        2097
+      ],
+      "open_uncertainty_id": "unc-0051",
+      "source_detail_and_comparison": [
+        {
+          "unit": "p18-u010",
+          "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/e9f30f8a-35f1-48d4-8df7-a9d19876abc9/3179,2915,227,301/full/0/default.jpg",
+          "sha256": "84f54fab1b342972c886d42bbe7efe0293a056c8e6c1f3a282666d71fec68b5d",
+          "size": [
+            227,
+            301
+          ]
+        },
+        {
+          "unit": "p18-u006",
+          "source": "https://iiif.bodleian.ox.ac.uk/iiif/image/e9f30f8a-35f1-48d4-8df7-a9d19876abc9/4037,3273,239,326/full/0/default.jpg",
+          "sha256": "46b0a6d2b6db8568bef8e97bb2a6729b46bef2f4d08e62c76af2aeb55ed25f66",
+          "size": [
+            239,
+            326
+          ]
+        }
+      ]
+    }
+  ]
+}
